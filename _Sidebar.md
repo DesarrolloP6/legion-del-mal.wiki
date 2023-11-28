@@ -1,5 +1,7 @@
 # [Home](Home)
 
-## 1. [Informacion](Informacion)
+## 1. [Instalaciones](Instalaciones)
 
-## 2. Footer
+## 2. [Contact](Contact)
+
+## 3. [About](About)
