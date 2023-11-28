@@ -2,5 +2,4 @@
 
 
 ### Para mas información 
-Contactarme o escríbame aquí
-
+[Escríbame aquí](Contact)
